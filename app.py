@@ -151,10 +151,10 @@ if uploaded_file is not None:
     left, right = st.columns(2)
     with left:
         st.subheader("Original Image")
-        st.image(image, width="stretch")
+        st.image(image, use_container_width=True)
     with right:
         st.subheader("Detected Image")
-        st.image(detected_image, width="stretch")
+        st.image(detected_image,use_container_width=True)
 
     st.subheader("Detection Summary")
     class_names = [result.names[int(c)].lower() for c in result.boxes.cls.tolist()]
